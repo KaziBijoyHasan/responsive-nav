@@ -15,7 +15,7 @@ header {
   background-color: rgb(123, 201, 45);
 }
 .logo {
-  width: 40px;
+  max-width: 40px;
 }
 .menu {
   display: flex;
